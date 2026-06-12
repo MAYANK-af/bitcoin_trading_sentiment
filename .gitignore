@@ -1,0 +1,10 @@
+# Ignore large datasets and data files
+*.csv
+
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
